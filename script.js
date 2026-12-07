@@ -1,3 +1,4 @@
+const cart = [];
 const buyButton = document.querySelector(".buy-button");
 const cartToggle = document.querySelector("#cart-toggle");
 const cartPanel = document.querySelector("#cart-panel");
@@ -24,7 +25,7 @@ buyButtons.forEach(function(button){
         const productName = button.dataset.name;
         const productPrice = Number(button.dataset.price);
 
-        cartCount.push({
+        cart.push({
             name: productName,
             price: productPrice
         });
@@ -40,11 +41,11 @@ function updateCart(){
 
     let subtotal = 0;
 
-    cartCount.forEach(function(item){
+    cart.forEach(function(item){
         const product = document.createElement("p");
 
         product.textContent = 
-        item.name + " - $" + item.pricetoFixed(2);
+        item.name + " - $" + item.price.toFixed(2);
 
         CartItems.appendChild(product);
 
@@ -66,7 +67,7 @@ checkoutButton.addEventListener("click", function(){
 
     let subtotal =0;
 
-    cartCount.forEach(function(item) {
+    cart.forEach(function(item) {
         const product = document.createElement("p");
 
         product.textContent = 

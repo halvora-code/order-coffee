@@ -10,7 +10,7 @@
             <!--Java Toggles-->
             <!--Cart Button-->
             <button id="cart-toggle">
-                Cart (span id=cart-count>0</span>)
+                Cart (<span id=cart-count>0</span>)
             </button>
 
             <!--Shopping cart section-->
@@ -46,30 +46,67 @@
         <h1 class="drinks-spaced">D R I N K S</h1>
 
         <!--Warm drink order oprions-->
-
-        <img src="warm-drinks/matcha Latte.png" alt="matcha latte" class="cold1-image">
+        <section class="products">
+        <div class="product-card">
+        <button class="buy-button" data-name="Matcha Latte" data-price="7.00">
+            <img src="warm-drinks/matcha Latte.png" alt="matcha latte" class="cold1-image">
+        </button>
         <p class="cold1-text">Matcha Latte</p>
         <p class="cold1-text2"><b>$7.00</b> 16 fl oz. </p>
-
+        <p class="price">$7.00</p>
+        </div>
+        </section>
+        <!--Divider-->
+        
+        <section class="products">
+        <div class="product-card">
+        <button class="buy-button" data-name="Drip Coffee" data-price="7.00">
         <img src="warm-drinks/drip coffee.png" alt="drip coffee" class="cold2-image">
+        </button>
         <p class="cold2-text">Drip Coffee</p>
         <p class="cold2-text2"><b>$7.00</b> 16 fl oz. </p>
-
+        </div>
+        </section> 
+        <!--Divider-->
+        <section class="products">
+            <div class="product-card">
+        <button class="buy-button" data-name="Carmel Latte" data-price="7.00">
         <img src="warm-drinks/carmel latte.png" alt="carmel latte" class="cold3-image">
+        </button>
         <p class="cold3-text">Carmel Latte</p>
         <p class="cold3-text2"><b>$7.00</b> 16 fl oz. </p>
+        </div>
+        </section>
 
+        <section class="products">
+        <div class="product-card">
+        <button class="buy-button" data-name="Mocha" data-price="7.00">
         <img src="warm-drinks/matcha.png" alt="Mocha" class="cold4-image">
+        </button>
         <p class="cold4-text">Mocha</p>
         <p class="cold4-text2"><b>$7.00</b> 16 fl oz. </p>
+        </div>
+        </section>
 
+        <section class="products">
+        <div class="product-card">
+        <button class="buy-button" data-name="White Matcha" data-price="7.00">
         <img src="warm-drinks/white matcha.png" alt="White Matcha" class="cold5-image">
+        </button>
         <p class="cold5-text">White Matcha</p>
         <p class="cold5-text2"><b>$7.00</b> 16 fl oz. </p>
+        </div>
+        </section>
 
+        <section class="products">
+            <div class="product-card">
+        <button class="buy-button" data-name="Chai Latte" data-price="7.00">
         <img src="warm-drinks/chai-latte.png" alt="chai latte" class="cold6-image">
+        </button>
         <p class="cold6-text">chai Latte</p>
         <p class="cold6-text2"><b>$7.00</b> 16 fl oz. </p>
+        </div>
+        </section>
 
         <!--Nav bar-->
 
@@ -85,6 +122,26 @@
         <hr class="underline1">
         <hr class="divider-1">
 
+
+        <!--Checkout Panel below-->
+
+        <section id="checkout-panel" hidden>
+            <div class="receipt">
+                <h2>Clothing Receipt</h2>
+                <p>Purchase Recipt</p>
+                <button id="continue-shopping" hidden>
+                    Continue Shopping
+                </button>
+
+                <hr>
+                <div id="checkout-items"></div>
+                <p>Subtotal: $<span id="checkout-subtotal">0.00</span></p>
+                <p>Tax: $1.00</p>
+                <h3>Total: $<span id="Checkout-total">0.00</span></h3>
+                <button id="payment-button">Make Payment</button>
+                <p id="payment-status"></p>
+            </div>
+        </section>
         
 
         <!--Confirmation Message-->
@@ -92,7 +149,7 @@
 
         <!--Welcome Message-->
         <!--Thank you for ordering! Your coffee will be ready shortly.-->
-
+        </section>
         <script src="script.js"></script>
     </body>
 </html>

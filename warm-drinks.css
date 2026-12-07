@@ -14,6 +14,108 @@ body {
     padding-bottom: 100px;
 }
 
+/*Shopping Cart Icon*/
+
+#continue-shopping{
+    position: absolute;
+    background-color: #683C49;
+    color: white;
+    border: none; 
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-family: inherit;
+    cursor: pointer;
+    width: 200px;
+}
+
+#cart-toggle{
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    background-color: #683C49;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: inherit;
+    z-index: 10;
+}
+
+#cart-panel{
+    position: fixed;
+    top: 65px;
+    right: 15px;
+    width: 200px;
+    max-width: calc(100% - 60px);
+    padding: 20px;
+    background-color: #ebe9dd;
+    border: 2px solid #524738;
+    z-index: 10;
+    text-align: left;
+}
+
+#cart-panel[hidden]{
+    display:none;
+}
+
+#cart-panel button{
+    background-color: #683C49;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/*receipt Design*/
+
+#checkout-panel{
+    
+    padding: 30px 15px;
+}
+
+.receipt{
+    background-color: white;
+    color: #333333;
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px #683C4933;
+    text-align: left;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.receipt h2{
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.receipt > p:first-of-type{
+    text-align:center;
+}
+
+.receipt hr{
+    border: none;
+    border-top: 1px dashed #99999999;
+    margin: 20px 0;
+}
+
+#payment-button{
+    width: 100%;
+    background-color: #683C49;
+    color: white;
+    padding: 14px;
+    border: none; 
+    border-radius: 8px;
+    font-family: inherit; 
+    cursor: pointer;
+    margin-top: 15px;
+}
+
 /*Navigation Bar*/
 
 .nav-bar{
