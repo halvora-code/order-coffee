@@ -4,7 +4,9 @@ This website took a while to make. Lining up the images, and then making new pag
 Some things with the JavaScript don't work (sadly spent so much time for not so good results :(.
 
 What the website has:
+
 -Different pages for each kind of drink
+
 -Prices match with oz size for each kind of drink
 
 The purpose:
